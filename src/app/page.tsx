@@ -18,7 +18,7 @@ export default function Home() {
               <a href="#how-it-works" className="text-gray-600 hover:text-gray-900 transition-colors">How It Works</a>
               <a href="#pricing" className="text-gray-600 hover:text-gray-900 transition-colors">Pricing</a>
               <a
-                href="https://training-builder.vercel.app/wizard"
+                href="https://training-builder-ui.servicevision.io/wizard"
                 className="px-4 py-2 bg-blue-600 text-white rounded-lg font-medium hover:bg-blue-700 transition-colors"
               >
                 Get Started
@@ -49,7 +49,7 @@ export default function Home() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://training-builder.vercel.app/wizard"
+              href="https://training-builder-ui.servicevision.io/wizard"
               className="px-8 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-xl font-semibold text-lg hover:from-blue-700 hover:to-indigo-700 transition-all shadow-lg shadow-blue-500/25"
             >
               Start Building Free
@@ -260,7 +260,7 @@ export default function Home() {
                 <div className="text-5xl font-bold text-gray-900 mb-2">$0</div>
                 <div className="text-gray-500 mb-4">Platform fee</div>
                 <a
-                  href="https://training-builder.vercel.app/wizard"
+                  href="https://training-builder-ui.servicevision.io/wizard"
                   className="inline-block px-8 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-xl font-semibold hover:from-blue-700 hover:to-indigo-700 transition-all shadow-lg shadow-blue-500/25"
                 >
                   Start Building
@@ -282,7 +282,7 @@ export default function Home() {
             their knowledge into professional training materials.
           </p>
           <a
-            href="https://training-builder.vercel.app/wizard"
+            href="https://training-builder-ui.servicevision.io/wizard"
             className="inline-block px-10 py-5 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-xl font-semibold text-lg hover:from-blue-700 hover:to-indigo-700 transition-all shadow-lg shadow-blue-500/25"
           >
             Create Your First Course
